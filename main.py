@@ -1,0 +1,1 @@
+print("selamat datang di program python pertama saya")
